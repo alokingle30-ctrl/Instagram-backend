@@ -255,3 +255,4 @@ if __name__ == "__main__":
     print("Post Comments:", app.get_post_comments(post_id))
 
     app.close()
+    app=InstagramBackend
