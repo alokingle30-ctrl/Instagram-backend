@@ -256,3 +256,6 @@ if __name__ == "__main__":
 
     app.close()
  app=InstagramBackend()
+ def app(environ, start_response):
+start_response('200 OK', [('Content-Type', 'text/plain')])
+return [b'Instagram Backend Running']
