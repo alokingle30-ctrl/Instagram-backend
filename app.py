@@ -255,6 +255,6 @@ if __name__ == "__main__":
     print("Post Comments:", app.get_post_comments(post_id))
 
     app.close()
-def app(environ, start_response):
+    def app(environ, start_response):
     start_response('200 OK', [('Content-Type', 'text/plain')])
-return [b'Instagram Backend Running']
+    return [b'Instagram Backend Running']
